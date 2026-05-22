@@ -1,0 +1,54 @@
+# Visual Studio user-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]uild[Ll]og.*
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio generated files
+Generated Files/
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# NuGet
+*.nupkg
+packages/
+!packages/build/
+.nuget/
+
+# Rider / JetBrains, if used
+.idea/
+*.sln.iml
+
+# VS Code, if also used
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+*.env
